@@ -1,0 +1,9 @@
+services:
+  nats:
+    image: nats
+    ports:
+      - "4222:4222"
+      - "1883:1883"
+    command: "-c /etc/nats/server.conf"
+    volumes:
+      - "./:/etc/nats/"
